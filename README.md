@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+## I'm Dushriq, a software engineer based in Johannesburg.
+
+## I mostly work on automation, I'd like to consider myself a full stack engineer because I enjoy everything. My main focuses are python, c++, javascript. 
+
 <!--
 **Dushriq/Dushriq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
