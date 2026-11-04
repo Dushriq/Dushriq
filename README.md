@@ -19,7 +19,7 @@ Following a project-first roadmap toward a junior Cloud / DevOps role:
 - [ ] Infrastructure as Code with Terraform
 - [ ] Kubernetes (EKS), Prometheus and Grafana
 
-Certifications planned along the way: AWS Solutions Architect Associate, Terraform Associate and CKA.
+Certifications planned along the way: AWS Cloud Practitioner, Solutions Architect Associate and Developer Associate, then Terraform Associate and CKA.
 
 ### Projects
 | Project | What it shows | Status |
